@@ -1,98 +1,130 @@
+---
+
+## Modelling Pipelines
+
+### 01. Custom Pipeline
+
+The custom pipeline follows a structured preprocessing
+approach involving imputation, value replacement and
+variable selection before model training.
+
+![Custom Pipeline](./pipelines/custom-pipeline.webp.png)
+
+*Figure 1. Custom modelling pipeline in SAS Viya Model Studio.*
+
+**Algorithms Evaluated**
+
+- Gradient Boosting
+- Neural Network
+- Decision Tree
+
+**Champion Model:** Gradient Boosting
+
+---
+
+### 02. Prebuilt Pipeline
+
+The prebuilt pipeline evaluates multiple predictive
+algorithms and incorporates ensemble learning.
+
+![Prebuilt Pipeline](./pipelines/prebuilt-pipeline.webp.png)
+
+*Figure 2. Prebuilt modelling pipeline in SAS Viya Model Studio.*
+
+**Algorithms Evaluated**
+
+- Neural Network
+- Linear Regression
+- Gradient Boosting
+- Forest
+- Decision Tree
+- Ensemble
+
+**Champion Model:** Ensemble
+
+---
+
+## Model Performance
+
+| Evaluation Metric | Custom Pipeline | Prebuilt Pipeline |
+|---|---:|---:|
+| Models Evaluated | 3 | 6 |
+| Champion Model | Gradient Boosting | Ensemble |
+| Test ASE | **430.4** | 468.1 |
+| R-Squared | **0.42** | 0.37 |
+
+> **Best-performing model by test ASE**
+>
+> Gradient Boosting achieved approximately 8.05% lower
+> test ASE than the prebuilt Ensemble model.
+
+---
+
+## Key Findings
+
+- Gradient Boosting achieved the lowest test ASE.
+- Ensemble performed best within the prebuilt pipeline.
+- Model performance varied across evaluation metrics.
+- Financial market uncertainty remains a significant
+  limitation in predicting IPO listing gains.
+
+---
+
+## Technologies & Concepts
+
+| Category | Tools and Techniques |
+|---|---|
+| Analytics Platform | SAS Viya |
+| Development | SAS Model Studio |
+| Machine Learning | Regression, Ensemble Learning |
+| Data Preparation | Imputation, Variable Selection |
+| Evaluation | ASE, RASE, MAE, R-Squared |
+| Domain | Financial Analytics |
+
+---
+
+## Research Documentation
+
+| Resource | Access |
+|---|---|
+| Research Paper | [View PDF](./reports/Indian_IPO_Listing_Gain_Analysis.pdf.pdf) |
+| Pipeline Documentation | [View Documentation](./pipelines/README.md) |
+| Custom Pipeline | [View Architecture](./pipelines/custom-pipeline.webp.png) |
+| Prebuilt Pipeline | [View Architecture](./pipelines/prebuilt-pipeline.webp.png) |
+
+---
+
+## Limitations
+
+The results are specific to the dataset and evaluation
+methodology used. Historical performance cannot guarantee
+future IPO outcomes.
+
+## Future Scope
+
+- Financial sentiment analysis
+- Macroeconomic indicator integration
+- Explainable AI techniques
+- Interactive prediction dashboard
+- Additional regression models
+
+---
+
+## Author
+
+**Shubhi Khandelwal**
+
+B.Tech in Artificial Intelligence & Data Science  
+SVKM's NMIMS, Indore  
+Class of 2028
+
+[Connect on GitHub](https://github.com/Shubhikhandelwal07)
+
+---
+
 <div align="center">
 
-# Indian IPO Listing Gain Analysis
-
-### Predictive Modelling & Financial Analytics
-
-Analysing Indian IPO listing performance through
-machine learning and statistical modelling.
-
-![SAS Viya](https://img.shields.io/badge/SAS_Viya-0066A1?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-5046A5?style=for-the-badge)
-![Finance](https://img.shields.io/badge/Financial_Analytics-176B58?style=for-the-badge)
-![Research](https://img.shields.io/badge/Academic_Research-374151?style=for-the-badge)
-
-**652 IPO Records · 2010–2026 · 2 Modelling Pipelines**
-
-[Research Paper](./reports/Indian_IPO_Listing_Gain_Analysis.pdf.pdf) |
-[Modelling Pipelines](./pipelines/) |
-[Model Performance](#model-performance) |
-[Key Findings](#key-findings)
+*An academic research project exploring machine learning
+applications in financial analytics.*
 
 </div>
-
----
-
-## Project Overview
-
-The Indian IPO market presents an interesting opportunity
-to study how investor demand, market expectations and
-issue characteristics influence listing-day performance.
-
-This project investigates whether historical IPO data can
-be used to estimate listing gains through machine learning.
-
-Using SAS Viya Model Studio, I developed and evaluated
-two modelling pipelines to compare predictive algorithms,
-data preprocessing techniques and ensemble learning
-approaches across 652 Indian IPO records.
-
----
-
-## Research Objectives
-
-- Investigate factors associated with IPO listing gains.
-- Analyse historical IPO market behaviour.
-- Develop predictive models using SAS Viya.
-- Compare custom and prebuilt modelling pipelines.
-- Evaluate model performance using regression metrics.
-- Examine the limitations of financial prediction.
-
----
-
-## Dataset Overview
-
-| Attribute | Description |
-|---|---|
-| Dataset | Indian IPO Dataset |
-| Total Observations | 652 |
-| Study Period | 2010–2026 |
-| Target Variable | Listing Gain |
-| Problem Type | Regression |
-| Domain | Financial Analytics |
-| Development Platform | SAS Viya Model Studio |
-
-### Variables in the Dataset
-
-| Variable | Description |
-|---|---|
-| Issue Size | Total IPO issue size in crores |
-| GMP | Grey Market Premium |
-| QIB | Qualified Institutional Buyers subscription |
-| HNI | High-Net-Worth Individual subscription |
-| RII | Retail Individual Investor subscription |
-| Offer Price | IPO issue price |
-| List Price | Price at market listing |
-| Listing Gain | Percentage change from offer price |
-
-### Listing Gain Calculation
-
-$$
-Listing\\ Gain\\ (\\%) = \\frac{Listing\\ Price - Offer\\ Price}{Offer\\ Price} \\times 100
-$$
-
----
-
-## Research Methodology
-
-```mermaid
-flowchart TD
-    A[Data Collection] --> B[Data Preparation]
-    B --> C[Exploratory Data Analysis]
-    C --> D[Feature Engineering]
-    D --> E[Custom Pipeline]
-    D --> F[Prebuilt Pipeline]
-    E --> G[Model Evaluation]
-    F --> G
-    G --> H[Comparative Analysis]
-    H --> I[Research Findings]
