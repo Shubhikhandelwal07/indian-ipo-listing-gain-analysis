@@ -62,3 +62,36 @@ inputs to avoid target leakage.
 
 The dataset supports academic research, exploratory
 data analysis and machine learning experimentation.
+
+---
+
+## Dataset Source and Acknowledgement
+
+The original dataset was obtained from Kaggle and
+subsequently prepared for predictive modelling and
+statistical analysis using SAS Viya Model Studio.
+
+| Attribute | Details |
+|---|---|
+| Dataset | Indian IPO Dataset with Grey Market Premium |
+| Original Author | Chetan Jadhav 2324 |
+| Platform | Kaggle |
+| Source Licence | CC0 – Public Domain |
+| Project Dataset | 652 IPO Records |
+
+[View Original Dataset on Kaggle](https://www.kaggle.com/datasets/chetanjadhav2324/indian-ipo-dataset-with-grey-market-premium-gmp)
+
+[View Source Licence](https://creativecommons.org/publicdomain/zero/1.0/)
+
+## Data Preparation
+
+The project dataset includes additional engineered
+features to support predictive modelling, including
+subscription ratios, temporal attributes, logarithmic
+transformations and categorical classifications.
+
+## Acknowledgement
+
+I acknowledge Chetan Jadhav for making the original
+dataset publicly available through Kaggle, enabling
+this academic research and analysis.
