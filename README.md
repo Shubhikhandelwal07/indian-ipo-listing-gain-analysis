@@ -2,11 +2,22 @@
 
 # Indian IPO Listing Gain Analysis
 
-### Predictive Modelling and Financial Analytics
+### Predictive Modelling & Financial Analytics
 
-**SAS Viya Model Studio | Machine Learning | Statistical Analysis**
+Analysing Indian IPO listing performance through
+machine learning and statistical modelling.
 
-2010–2026 · 652 IPO Records
+![SAS Viya](https://img.shields.io/badge/SAS_Viya-0066A1?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-5046A5?style=for-the-badge)
+![Finance](https://img.shields.io/badge/Financial_Analytics-176B58?style=for-the-badge)
+![Research](https://img.shields.io/badge/Academic_Research-374151?style=for-the-badge)
+
+**652 IPO Records · 2010–2026 · 2 Modelling Pipelines**
+
+[Research Paper](./reports/Indian_IPO_Listing_Gain_Analysis.pdf.pdf) |
+[Modelling Pipelines](./pipelines/) |
+[Model Performance](#model-performance) |
+[Key Findings](#key-findings)
 
 </div>
 
@@ -14,111 +25,74 @@
 
 ## Project Overview
 
-This project investigates the listing-day performance of
-Initial Public Offerings (IPOs) in the Indian financial market
-using historical data and machine learning techniques.
+The Indian IPO market presents an interesting opportunity
+to study how investor demand, market expectations and
+issue characteristics influence listing-day performance.
 
-The study focuses on understanding the factors influencing
-IPO listing gains and evaluating the predictive performance
-of different machine learning models using SAS Viya Model Studio.
+This project investigates whether historical IPO data can
+be used to estimate listing gains through machine learning.
+
+Using SAS Viya Model Studio, I developed and evaluated
+two modelling pipelines to compare predictive algorithms,
+data preprocessing techniques and ensemble learning
+approaches across 652 Indian IPO records.
+
+---
 
 ## Research Objectives
 
-- Analyse historical IPO listing performance.
-- Investigate factors influencing listing gains.
-- Develop and evaluate predictive models.
+- Investigate factors associated with IPO listing gains.
+- Analyse historical IPO market behaviour.
+- Develop predictive models using SAS Viya.
 - Compare custom and prebuilt modelling pipelines.
-- Identify the best-performing model based on evaluation metrics.
+- Evaluate model performance using regression metrics.
+- Examine the limitations of financial prediction.
+
+---
 
 ## Dataset Overview
 
-| Attribute | Details |
+| Attribute | Description |
 |---|---|
-| Total Records | 652 |
+| Dataset | Indian IPO Dataset |
+| Total Observations | 652 |
 | Study Period | 2010–2026 |
-| Market | Indian IPO Market |
 | Target Variable | Listing Gain |
-| Domain | Financial Analytics |
 | Problem Type | Regression |
-| Platform | SAS Viya Model Studio |
+| Domain | Financial Analytics |
+| Development Platform | SAS Viya Model Studio |
 
-## Methodology
+### Variables in the Dataset
 
-The project follows a structured analytical workflow.
+| Variable | Description |
+|---|---|
+| Issue Size | Total IPO issue size in crores |
+| GMP | Grey Market Premium |
+| QIB | Qualified Institutional Buyers subscription |
+| HNI | High-Net-Worth Individual subscription |
+| RII | Retail Individual Investor subscription |
+| Offer Price | IPO issue price |
+| List Price | Price at market listing |
+| Listing Gain | Percentage change from offer price |
 
-1. Data collection and understanding
-2. Data preparation and preprocessing
-3. Exploratory data analysis
-4. Predictive model development
-5. Pipeline comparison
-6. Model evaluation and interpretation
+### Listing Gain Calculation
 
-## Modelling Pipelines
-
-### Pipeline 01 — Custom Pipeline
-
-A manually configured modelling pipeline designed to
-explore preprocessing techniques, model development
-and predictive performance.
-
-### Pipeline 02 — Prebuilt Pipeline
-
-A predefined SAS Viya modelling pipeline used to
-evaluate alternative modelling approaches and
-compare their performance.
-
-## Model Performance
-
-| Model | Mean Squared Error (MSE) |
-|---|---:|
-| Decision Tree | 523.76 |
-| **Ensemble Model** | **468.13** |
-
-### Key Finding
-
-The ensemble model achieved approximately **10.6% lower
-Mean Squared Error** compared with the decision tree,
-demonstrating improved predictive performance in
-this comparison.
-
-## Technologies and Concepts
-
-- SAS Viya
-- SAS Model Studio
-- Machine Learning
-- Predictive Analytics
-- Regression Analysis
-- Ensemble Learning
-- Statistical Analysis
-- Model Evaluation
-
-## Limitations
-
-IPO listing performance can be influenced by changing
-market conditions, investor sentiment and external economic
-factors. Historical model performance does not guarantee
-future financial outcomes.
-
-## Future Scope
-
-- Incorporating market sentiment analysis.
-- Evaluating additional machine learning algorithms.
-- Integrating updated IPO market data.
-- Developing an interactive prediction dashboard.
+$$
+Listing\\ Gain\\ (\\%) = \\frac{Listing\\ Price - Offer\\ Price}{Offer\\ Price} \\times 100
+$$
 
 ---
 
-## Author
+## Research Methodology
 
-**Shubhi Khandelwal**
-
-B.Tech in Artificial Intelligence & Data Science  
-SVKM's NMIMS, Indore  
-Class of 2028
-
-[GitHub Profile](https://github.com/Shubhikhandelwal07)
-
----
-
-*Developed as an academic project for research and
-educational purposes.*
+```mermaid
+flowchart TD
+    A[Data Collection] --> B[Data Preparation]
+    B --> C[Exploratory Data Analysis]
+    C --> D[Feature Engineering]
+    D --> E[Custom Pipeline]
+    D --> F[Prebuilt Pipeline]
+    E --> G[Model Evaluation]
+    F --> G
+    G --> H[Comparative Analysis]
+    H --> I[Research Findings]
